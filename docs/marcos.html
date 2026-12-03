@@ -16,12 +16,12 @@
     <h1>Marcos</h1>
     <p class="subtitulo">A sua vida contada em dias, com bom humor</p>
     <p class="nota-demo">
-      Versão 0.1.0. O app ainda não está publicado na internet.
+      Versão 0.2.0. O app ainda não está publicado na internet.
     </p>
   </header>
   <article class="conteudo">
 <h1>Marcos — Há Quanto Tempo…?</h1>
-<p>Web app instalável (<strong>PWA</strong>) em que a pessoa cadastra um acontecimento e o app conta o tempo em linguagem natural: "Não corto o cabelo há 47 dias". Ele lembra quando passa do prazo, comemora conquistas e, toda manhã, conta que dia é hoje. Feito em <strong>HTML, CSS e JavaScript puros</strong>, sem dependências e sem cadastro: os marcos ficam só no aparelho.</p>
+<p>Web app instalável (<strong>PWA</strong>) em que a pessoa cadastra um acontecimento e o app conta o tempo em linguagem natural: "Não corto o cabelo há 47 dias". Ele lembra quando passa do prazo, comemora conquistas e, toda manhã, conta que dia é hoje. Feito em <strong>HTML, CSS e JavaScript puros</strong>, sem dependências no app e sem cadastro: os marcos ficam só no aparelho.</p>
 <hr>
 <h2>📰 Visão Geral da Interface</h2>
 <section class="vitrine">
@@ -55,7 +55,7 @@
       <div class="vitrine-info">
         <span class="vitrine-tag">Coleção</span>
         <h4>🗓️ Mural do Mês</h4>
-        <p>Cada edição aberta vira um selo. Faltar não apaga nada.</p>
+        <p>Cada edição aberta vira um selo. Faltar não apaga nada, e o mural pode ser guardado como imagem.</p>
       </div>
     </div>
     <div class="vitrine-card">
@@ -87,12 +87,14 @@
 <h3>Principais Funcionalidades</h3>
 <ol>
 <li><p><strong>Pendências e conquistas:</strong> intervalo ideal, situação (em dia, perto do prazo ou atrasado), histórico e estatísticas.</p></li>
+<li><p><strong>Registro rápido:</strong> uma frase escrita ou falada ("troquei o óleo sábado passado"), sempre com confirmação; "Fiz de novo" na notificação, onde o sistema mostrar botões; e atalhos no ícone do app.</p></li>
+<li><p><strong>Ritmo, recorde e lembranças:</strong> prazo sugerido pelo histórico (os de saúde e manutenção nunca são alongados), recorde nas conquistas e "Neste dia", com o que a pessoa fez em outros anos.</p></li>
 <li><p><strong>Hoje é dia de quê?</strong> Feriados e datas comemorativas para quase todos os dias do ano.</p></li>
 <li><p><strong>Lembretes:</strong> notificação pelo servidor de push mesmo com o app fechado; ela chega vazia e o texto é montado no aparelho.</p></li>
 <li><p><strong>Áudio e tons:</strong> sete personagens, recado gravado com a própria voz e seis tons de frases, do Zoeiro ao Sério.</p></li>
 <li><p><strong>Curiosidades:</strong> o tempo em números palpáveis, com fórmulas e fontes documentadas.</p></li>
 <li><p><strong>Privacidade:</strong> sem conta e sem anúncios; para os lembretes, o servidor guarda só o endereço de notificação e os horários.</p></li>
-<li><p><strong>Também:</strong> tema claro e escuro, uso offline e cópia de segurança em arquivo.</p></li>
+<li><p><strong>Também:</strong> tema claro e escuro, uso offline e cópia de segurança com os recados de voz, automática no Chrome e no Edge para computador.</p></li>
 </ol>
 <hr>
 <h2>🛠️ Especificações Técnicas</h2>
@@ -100,9 +102,9 @@
 <li><strong>App:</strong> HTML, CSS e JavaScript puros (ES Modules), sem build e sem dependências</li>
 <li><strong>Dados:</strong> IndexedDB, no aparelho</li>
 <li><strong>PWA:</strong> service worker, funcionamento offline e notificações</li>
-<li><strong>Servidor:</strong> Node.js 24 (<code>node:http</code> e <code>node:sqlite</code>) e Web Push com VAPID</li>
+<li><strong>Servidor:</strong> Node.js 24 e Web Push com VAPID; SQLite no computador e Postgres (Neon) preparado para a hospedagem no Vercel</li>
 <li><strong>Áudio e imagem:</strong> Web Speech API, MediaRecorder e Canvas API</li>
-<li><strong>Testes:</strong> 50 testes automáticos e roteiros de ponta a ponta no Chrome; falta o teste em iPhone e Android reais</li>
+<li><strong>Testes:</strong> 71 testes automáticos e roteiros de ponta a ponta no Chrome; faltam os testes em iPhone, Android, Vercel e Neon reais</li>
 </ul>
 <hr>
 <h2>📂 Estrutura de Arquivos do Projeto</h2>
@@ -111,7 +113,8 @@
 ├── LICENSE       # Licença comercial proprietária
 ├── AGENTS.md     # Regras e contexto para qualquer IA
 ├── web/          # App: telas, regras, service worker, fontes e ícones
-├── servidor/     # Servidor HTTP e agenda de lembretes
+├── servidor/     # API e envio dos lembretes
+├── api/          # Entrada das funções no Vercel
 ├── tests/        # Testes automáticos
 ├── tools/        # Servidor local, ícones, telas e testes no Chrome
 ├── docs/         # Decisões, escopo, fontes e telas
