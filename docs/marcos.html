@@ -19,7 +19,7 @@
       🌐 Abrir o app no ar
     </a>
     <p class="nota-demo">
-      Versão 0.3.14. Funciona no navegador e pode ser instalado como app no celular e no computador.
+      Versão 0.3.21. Funciona no navegador e pode ser instalado como app no celular e no computador.
     </p>
   </header>
   <article class="conteudo">
@@ -89,9 +89,10 @@
 </section>
 <h3>Principais Funcionalidades</h3>
 <ol>
-<li><p><strong>Pendências e conquistas:</strong> intervalo ideal, situação (em dia, perto do prazo ou atrasado), histórico e estatísticas.</p></li>
+<li><p><strong>Pendências e conquistas:</strong> intervalo ideal, situação (em dia, perto do prazo ou atrasado), histórico, estatísticas e observações livres em cada marco.</p></li>
+<li><p><strong>Ordenar e filtrar:</strong> botões no topo para ver só marcos ou conquistas, filtrar por etiqueta e situação e mudar a ordem (mais urgentes, há mais tempo, mais recentes ou de A a Z).</p></li>
 <li><p><strong>Primeira abertura com guia e pergunta:</strong> um guia de 8 passos, que dá para pular, mostra cada parte do app e explica por que instalar, que é o que garante as notificações; depois, "Há quanto tempo você não corta o cabelo?". A resposta já vira o primeiro marco.</p></li>
-<li><p><strong>Foto do marco:</strong> opcional, vira a capa no lugar do emoji e o fundo do cartão para Stories; é reduzida e fica só no aparelho.</p></li>
+<li><p><strong>Foto do marco:</strong> opcional, vira a capa no lugar do emoji e o fundo do cartão para Stories, e abre em tela cheia com zoom; é reduzida e fica só no aparelho.</p></li>
 <li><p><strong>Registro rápido:</strong> uma frase escrita ou falada ("troquei o óleo sábado passado"), sempre com confirmação; "Fiz de novo" na notificação, onde o sistema mostrar botões; e atalhos no ícone do app.</p></li>
 <li><p><strong>Ritmo, recorde e lembranças:</strong> prazo sugerido pelo histórico (os de saúde e manutenção nunca são alongados), recorde nas conquistas e "Neste dia", com o que a pessoa fez em outros anos.</p></li>
 <li><p><strong>Hoje é dia de quê?</strong> Feriados e datas comemorativas para quase todos os dias do ano.</p></li>
@@ -100,7 +101,8 @@
 <li><p><strong>Curiosidades:</strong> o tempo em números palpáveis, com fórmulas e fontes documentadas.</p></li>
 <li><p><strong>Privacidade:</strong> sem conta e sem anúncios; para os lembretes, o servidor guarda só o endereço de notificação e os horários.</p></li>
 <li><p><strong>Cópia do mês:</strong> uma vez por mês o app lembra de guardar a cópia, com fotos e recados de voz, num toque; no Chrome e no Edge para computador, ela se atualiza sozinha numa pasta, com uma cópia separada por mês.</p></li>
-<li><p><strong>Também:</strong> tema claro e escuro, uso offline, aviso de versão nova, que atualiza num toque, e "Mandar sugestão" por e-mail.</p></li>
+<li><p><strong>Computador e celular juntos:</strong> com o servidor rodando no próprio computador e o celular na rede privada do Tailscale, os dois ficam com os mesmos marcos, nos dois sentidos; se os dois mudarem ao mesmo tempo, o app pergunta qual versão fica.</p></li>
+<li><p><strong>Também:</strong> tema claro e escuro, uso offline, aviso de versão nova, que atualiza num toque, e "Mandar sugestão" pelo WhatsApp.</p></li>
 </ol>
 <hr>
 <h2>🛠️ Especificações Técnicas</h2>
@@ -110,7 +112,7 @@
 <li><strong>PWA:</strong> service worker, funcionamento offline e notificações</li>
 <li><strong>Servidor:</strong> Node.js 24 e Web Push com VAPID; SQLite no computador e Postgres (Neon) na hospedagem no Vercel</li>
 <li><strong>Áudio e imagem:</strong> vozes geradas no desenvolvimento com ElevenLabs e Google Cloud Text-to-Speech, Web Speech API, MediaRecorder e Canvas API</li>
-<li><strong>Testes:</strong> 88 testes automáticos e roteiros de ponta a ponta no Chrome, rodados no GitHub Actions a cada envio; faltam os testes em iPhone, Android, Vercel e Neon reais</li>
+<li><strong>Testes:</strong> 108 testes automáticos e roteiros de ponta a ponta no Chrome, rodados no GitHub Actions a cada envio; faltam os testes em iPhone, Android, Vercel e Neon reais</li>
 </ul>
 <hr>
 <h2>📂 Estrutura de Arquivos do Projeto</h2>
