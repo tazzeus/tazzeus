@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guia Fortnite — README</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">
+  <a href="https://github.com/tazzeus" class="voltar">&larr; tazzeus</a>
+  <span class="badge">Somente leitura &middot; código-fonte privado</span>
+</div>
+<main>
+  <header class="cabecalho">
+    <h1>Guia Fortnite</h1>
+    <p class="subtitulo">Configuração ideal para Zero Build, no mouse ou no controle</p>
+    <p class="nota-demo">
+      Uma página só, que funciona no navegador do computador e do celular, sem cadastro.
+    </p>
+  </header>
+  <article class="conteudo">
+<h1>Guia Fortnite — Configuração Ideal</h1>
+<p>Guia de configuração do Fortnite para quem joga <strong>sem construção (Zero Build)</strong>, em português e ajustado ao equipamento de cada pessoa. A pessoa preenche o mouse ou o controle, o PC ou o console e a sensibilidade, e o guia monta o resto: eDPI, cm por volta, binds, vídeo, rede e um teste de mira que diz se a sensibilidade parece alta, baixa ou certa. Feito em <strong>HTML, CSS e JavaScript puros</strong>, sem dependências.</p>
+<hr>
+<h2>🎯 Visão Geral da Interface</h2>
+<section class="vitrine">
+  <div class="vitrine-destaque">
+    <img src="screenshots/guia-fortnite.png" alt="Topo do guia com o título Fortnite, a mira com o cm por volta, o quadro da temporada e o menu em grupos">
+    <div class="vitrine-info">
+      <span class="vitrine-tag">Computador</span>
+      <h4>🎮 Tudo em Cinco Grupos</h4>
+      <p>Começar, Mira, Jogo e vídeo, Rede e Ajuda e Ferramentas, com a temporada atual do Fortnite no topo.</p>
+    </div>
+  </div>
+  <div class="vitrine-grid">
+    <div class="vitrine-card">
+      <img src="screenshots/guia-fortnite-teste.png" alt="Aba Teste de mira com a escolha do exercício e da mira">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Treino</span>
+        <h4>🎯 Teste de Mira</h4>
+        <p>Virar e acertar ou acompanhar alvo, com e sem mira aberta, no mouse ou no controle, em tela cheia.</p>
+      </div>
+    </div>
+    <div class="vitrine-card">
+      <img src="screenshots/guia-fortnite-celular.png" alt="Aba Sensibilidade no celular, no tema claro">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Celular</span>
+        <h4>📱 Sem Rolagem Lateral</h4>
+        <p>Cada aba cabe na tela do celular, nos temas claro e escuro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<h3>Principais Funcionalidades</h3>
+<ol>
+<li><p><strong>Sensibilidade:</strong> eDPI, cm por volta, faixa em que a pessoa está e teste prático com régua para conferir o DPI real do mouse.</p></li>
+<li><p><strong>Teste de mira:</strong> dois exercícios que medem se o movimento passa do alvo, fica curto ou acerta direto, com sugestão de quanto mudar a sensibilidade e histórico em gráfico.</p></li>
+<li><p><strong>Mouse e controle:</strong> binds e botões editáveis, gravados ao apertar a tecla, com aviso de teclas repetidas; zona morta e curva para o controle.</p></li>
+<li><p><strong>Vídeo, placa e rede:</strong> dicas que mudam com o monitor, a placa de vídeo (NVIDIA, AMD ou Intel), o console e o FPS do PC; ping, cabo e NAT.</p></li>
+<li><p><strong>Pegada e movimento:</strong> palma, garra e ponta dos dedos, pulso e antebraço, tamanho mínimo do mousepad e rotina de treino da semana.</p></li>
+<li><p><strong>Perfis e comparação:</strong> várias configurações com nome, trocadas com um clique, e comparação lado a lado com a de um amigo.</p></li>
+<li><p><strong>Também:</strong> lista "Antes de jogar", problemas comuns com soluções, glossário, calculadora, cópia de segurança e temporada atual com aviso de fim.</p></li>
+</ol>
+<hr>
+<h2>🛠️ Especificações Técnicas</h2>
+<ul>
+<li><strong>Página:</strong> HTML, CSS e JavaScript puros, em um único arquivo, sem build e sem dependências</li>
+<li><strong>Dados:</strong> localStorage no navegador; aberto como artefato no Claude, também salva na conta da pessoa</li>
+<li><strong>Teste de mira:</strong> Pointer Lock API, Fullscreen API e Gamepad API, com a mesma conta de giro do Fortnite</li>
+<li><strong>Testes:</strong> conferido no Chrome com Playwright, de 360 a 1280 px, nos temas claro e escuro</li>
+</ul>
+<hr>
+<h2>📂 Estrutura de Arquivos do Projeto</h2>
+<pre><code class="language-text">guia-fortnite/
+├── README.md     # Apresentação e documentação
+├── LICENSE       # Licença proprietária
+├── index.html    # O guia inteiro
+├── thumb.png     # Imagem de capa para links
+└── docs/         # Telas do README
+</code></pre>
+
+  </article>
+</main>
+</body>
+</html>
