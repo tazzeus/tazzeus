@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puxa Treino com Elásticos — README</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">
+  <a href="https://github.com/tazzeus" class="voltar">&larr; tazzeus</a>
+  <span class="badge">Somente leitura &middot; código-fonte privado</span>
+</div>
+<main>
+  <header class="cabecalho">
+    <h1>Puxa Treino com Elásticos</h1>
+    <p class="subtitulo">Uma faixa elástica, o celular e 20 minutos</p>
+    <a href="https://claude.ai/artifact/5hsuvxH7BAyyA2RtHWayaP" class="botao-demo" target="_blank" rel="noopener noreferrer">
+      🌐 Abrir o app
+    </a>
+    <p class="nota-demo">
+      Versão 0.9.0, a dos testadores. Abre no navegador do celular ou do computador; com uma conta do Claude, os treinos ficam guardados na conta.
+    </p>
+  </header>
+  <article class="conteudo">
+<h1>Puxa Treino com Elásticos — Sem Anúncios, sem Cadastro e sem Internet</h1>
+<p>Web app instalável (<strong>PWA</strong>) de treino com faixa elástica e mini band. O app monta o treino do dia, mostra cada um dos <strong>51 exercícios</strong> com personagens 3D próprios (homem e mulher) que deixam os músculos trabalhados em destaque e a faixa esticando de verdade, e conduz o treino com voz, do aquecimento à última série. Feito em <strong>HTML, CSS e JavaScript puros</strong> com <strong>three.js</strong> no 3D, funciona sem internet e sem cadastro: os dados ficam no aparelho da pessoa.</p>
+<hr>
+<h2>📰 Visão Geral da Interface</h2>
+<section class="vitrine">
+  <div class="vitrine-destaque">
+    <img src="screenshots/puxa-treino-com-elasticos.png" alt="Tela Hoje no computador: treino Pernas e glúteos com a personagem 3D fazendo passo lateral com mini band">
+    <div class="vitrine-info">
+      <span class="vitrine-tag">Computador</span>
+      <h4>🏋️ O Treino do Dia em Destaque</h4>
+      <p>A tela Hoje abre com o treino do dia e a figura 3D já no movimento, com os músculos trabalhados em destaque.</p>
+    </div>
+  </div>
+  <div class="vitrine-grid">
+    <div class="vitrine-card">
+      <img src="screenshots/puxa-treino-com-elasticos-hoje.png" alt="Tela Hoje no celular com o treino do dia e a semana">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Celular</span>
+        <h4>📅 Hoje e Sua Semana</h4>
+        <p>O treino do dia e a escolha do treino de cada dia da semana.</p>
+      </div>
+    </div>
+    <div class="vitrine-card">
+      <img src="screenshots/puxa-treino-com-elasticos-exercicio.png" alt="Card de exercício com a figura 3D, os músculos e o passo a passo">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Exercício</span>
+        <h4>🧍 Personagem 3D com os Músculos</h4>
+        <p>A figura gira com o dedo, mostra os músculos principais e auxiliares e a faixa estica na fase de força.</p>
+      </div>
+    </div>
+    <div class="vitrine-card">
+      <img src="screenshots/puxa-treino-com-elasticos-certo-errado.png" alt="Aba Certo e errado mostrando o erro comum do exercício">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Técnica</span>
+        <h4>✅ Certo e Errado</h4>
+        <p>Cada exercício mostra o erro mais comum, lado a lado com o jeito certo.</p>
+      </div>
+    </div>
+    <div class="vitrine-card">
+      <img src="screenshots/puxa-treino-com-elasticos-virada.png" alt="Card do exercício dobrando ao meio para o próximo, como uma revista">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Navegação</span>
+        <h4>📖 Card que Vira como Revista</h4>
+        <p>Dentro de um treino, o card dobra ao meio para o próximo exercício, com a folha seguindo o dedo.</p>
+      </div>
+    </div>
+    <div class="vitrine-card">
+      <img src="screenshots/puxa-treino-com-elasticos-guiado.png" alt="Treino guiado com a fila numerada, a contagem e a figura no ritmo">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Treino guiado</span>
+        <h4>🔊 Treino Guiado com Voz</h4>
+        <p>Contagem por tempo ou repetições, descanso, troca de lado e uma fila numerada que leva a qualquer exercício.</p>
+      </div>
+    </div>
+    <div class="vitrine-card">
+      <img src="screenshots/puxa-treino-com-elasticos-progresso.png" alt="Aba Progresso com treinos, minutos, gráfico da semana e histórico">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Progresso</span>
+        <h4>📈 Progresso e Medidas</h4>
+        <p>Treinos, minutos, dias seguidos, evolução de cada exercício e o registro de peso e medidas do corpo.</p>
+      </div>
+    </div>
+    <div class="vitrine-card">
+      <img src="screenshots/puxa-treino-com-elasticos-desafio.png" alt="Desafio de 30 dias com as trilhas">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Desafio</span>
+        <h4>🏁 Desafio de 30 Dias</h4>
+        <p>Quatro trilhas pelo objetivo: Completo, Força e massa, Ritmo e queima, Postura e mobilidade.</p>
+      </div>
+    </div>
+    <div class="vitrine-card">
+      <img src="screenshots/puxa-treino-com-elasticos-boas-vindas.png" alt="Boas-vindas com as três perguntas: equipamento, nível e personagem">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Primeira vez</span>
+        <h4>👋 Boas-vindas em Três Perguntas</h4>
+        <p>Equipamento, nível e personagem: os treinos já saem certos desde o começo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<h3>Principais Funcionalidades</h3>
+<ol>
+<li><p><strong>51 exercícios em três níveis:</strong> treinos prontos por grupo muscular e treinos montados pela pessoa, em Leve, Médio e Forte, com duração de 15, 20 ou 25 minutos, alongamento rápido e favoritos.</p></li>
+<li><p><strong>Faixa de verdade:</strong> a faixa estica na fase de força, não afrouxa no meio, afina ao esticar e não atravessa o corpo; a porta serve de apoio quando o exercício pede. Um teste automático confere isso nos 51 exercícios e nos dois personagens.</p></li>
+<li><p><strong>Troca pelo equipamento:</strong> sem mini band ou sem prendedor de porta, o treino troca sozinho o exercício por outro do mesmo grupo; dá para pedir uma versão mais fácil ou mais difícil.</p></li>
+<li><p><strong>Treino guiado com voz:</strong> aquecimento, contagem, descanso, troca de lado, bipes nos últimos segundos e a tela acesa durante o treino. Se o app fechar no meio, na próxima vez ele oferece continuar, salvar o que foi feito ou descartar.</p></li>
+<li><p><strong>Registro da faixa:</strong> a faixa e as repetições de cada exercício, com aviso de quando subir de faixa.</p></li>
+<li><p><strong>Timer livre:</strong> trabalho, descanso e rodadas, com modelos prontos como Tabata.</p></li>
+<li><p><strong>Lembrete no calendário:</strong> um evento semanal nos dias de treino, com alarme na hora escolhida, que funciona com o app fechado.</p></li>
+<li><p><strong>Acessível:</strong> leitores de tela anunciam cada etapa do treino, e o app respeita quem prefere menos movimento.</p></li>
+<li><p><strong>Também:</strong> tema claro e escuro, uso offline, instalação como app e cópia de segurança em arquivo.</p></li>
+</ol>
+<hr>
+<h2>🛠️ Especificações Técnicas</h2>
+<ul>
+<li><strong>App:</strong> HTML, CSS e JavaScript puros, sem dependências no app</li>
+<li><strong>3D:</strong> three.js com esqueleto, músculos marcados em textura e a faixa calculada a cada quadro</li>
+<li><strong>Personagens:</strong> corpos próprios gerados a partir do MakeHuman (CC0), com esqueleto e cabelos da Quaternius, por um pipeline em Python</li>
+<li><strong>PWA:</strong> service worker com todos os arquivos guardados para uso offline e versão gerada a partir do conteúdo</li>
+<li><strong>Voz e tela:</strong> Web Speech API, Wake Lock API e Web Audio API</li>
+<li><strong>Testes:</strong> teste da faixa nos 51 exercícios e teste do app com toques de verdade (boas-vindas, virada, treino guiado, retomada, histórico, medidas e backup); conferido num Android real a 60 quadros por segundo</li>
+</ul>
+<hr>
+<h2>📂 Estrutura de Arquivos do Projeto</h2>
+<pre><code class="language-text">puxa-treino-com-elasticos/
+├── index.html    # A página do app
+├── sw.js         # Service worker
+├── app/          # Estilos, JavaScript, motor 3D, personagens, imagens e fonte
+├── fonte-3d/     # Código do motor 3D: poses, músculos e faixa
+├── tests/        # Testes da faixa e do app
+├── tools/        # Versão do service worker, telas e pipeline dos personagens
+├── docs/         # Telas do README
+├── README.md     # Apresentação e documentação
+├── LICENSE       # Licença comercial proprietária
+└── AGENTS.md     # Regras e contexto para qualquer IA
+</code></pre>
+<hr>
+<h2>🔄 Diretrizes de Versionamento Git (Multi-IA)</h2>
+<ul>
+<li><strong>Branch <code>dev</code></strong>: Branch ativa de trabalho para desenvolvimento, novos recursos e documentação.</li>
+<li><strong>Branch <code>main</code></strong>: Branch estável de lançamento, só com o app publicado. O merge de <code>dev</code> para <code>main</code> é realizado <strong>exclusivamente mediante solicitação explícita do usuário</strong>.</li>
+</ul>
+
+
+  </article>
+</main>
+</body>
+</html>
