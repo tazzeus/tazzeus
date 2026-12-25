@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geminelson — README</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">
+  <a href="https://github.com/tazzeus" class="voltar">&larr; tazzeus</a>
+  <span class="badge">Somente leitura &middot; código-fonte privado</span>
+</div>
+<main>
+  <header class="cabecalho">
+    <h1>Geminelson</h1>
+    <p class="subtitulo">É só chamar</p>
+  </header>
+  <article class="conteudo">
+<h1>Geminelson — Assistente de Mesa com Rosto e Voz</h1>
+<p>Assistente de mesa que está sempre à escuta, ajuda no dia a dia e dá bom dia, boa tarde e boa noite. Uma tela preta mostra a hora, o calendário, a agenda e um rostinho animado; basta dizer <strong>"Ô, Geminelson"</strong> e conversar. Roda num PC comum e abre em qualquer navegador ou como app no celular (<strong>PWA</strong>).</p>
+<hr>
+<h2>📰 Visão Geral da Interface</h2>
+<section class="vitrine">
+  <div class="vitrine-destaque">
+    <img src="screenshots/geminelson.png" alt="Tela inicial do Geminelson com hora, calendário, agenda de exemplo e o rostinho laranja suando ao lado de um termômetro em 32 graus">
+    <div class="vitrine-info">
+      <span class="vitrine-tag">Tela inicial</span>
+      <h4>🕚 Hora, Calendário, Agenda e um Rosto</h4>
+      <p>O rostinho muda de cor com a temperatura e sua no calor. A agenda da imagem é de exemplo.</p>
+    </div>
+  </div>
+  <div class="vitrine-grid">
+    <div class="vitrine-card">
+      <img src="screenshots/geminelson-seu-nelson.png" alt="Rosto do Seu Nelson, com sobrancelhas, bigode e barba de mestre oriental">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Dois personagens</span>
+        <h4>🧙 Seu Nelson, o Velho Sábio</h4>
+        <p>Chamado pelo nome, ele assume a tela com outra voz, outro rosto e conselhos.</p>
+      </div>
+    </div>
+    <div class="vitrine-card">
+      <img src="screenshots/geminelson-rostinho.png" alt="Só o rostinho animado em tela cheia">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Descanso</span>
+        <h4>👀 Só o Rostinho</h4>
+        <p>Depois de 5 minutos parado, fica apenas o rosto, com piscadas, olhares e cochilos.</p>
+      </div>
+    </div>
+    <div class="vitrine-card">
+      <img src="screenshots/geminelson-modo-dormir.png" alt="Modo dormir em vermelho escuro, com os olhos fechados e ZzZz">
+      <div class="vitrine-info">
+        <span class="vitrine-tag">Cabeceira</span>
+        <h4>😴 Modo Dormir</h4>
+        <p>Tudo em vermelho escuro e voz baixa, até as 6h30. Ele continua ouvindo o nome.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<h3>Principais Funcionalidades</h3>
+<ol>
+<li><p><strong>Conversa natural:</strong> o nome só abre a conversa; depois ela segue sem repeti-lo, e dá para interromper a resposta falando por cima.</p></li>
+<li><p><strong>Dois nomes, duas vozes:</strong> o Geminelson cuida do dia a dia, e o Seu Nelson, um velho sábio, dá conselhos e faz as saudações.</p></li>
+<li><p><strong>Saudações com humor:</strong> bom dia, boa tarde e boa noite em cinco humores, do caloroso ao sem paciência, e o que se comemora em cada dia do ano.</p></li>
+<li><p><strong>Rosto expressivo:</strong> 12 gestos, estados de ouvir, pensar e falar, e seis cores conforme a temperatura.</p></li>
+<li><p><strong>Painéis a um clique:</strong> rádios ao vivo por cidade, com busca e favoritas; previsão de 24 horas e 7 dias com radar de chuva; câmeras; e YouTube.</p></li>
+<li><p><strong>Cidade automática:</strong> com permissão, o app identifica a cidade do aparelho e usa o clima dela.</p></li>
+<li><p><strong>Fala do celular transcrita em casa:</strong> um modelo de voz roda no próprio PC, e o áudio não é gravado.</p></li>
+</ol>
+<hr>
+<h2>🛠️ Especificações Técnicas</h2>
+<ul>
+<li><strong>Servidor:</strong> Python 3.12 e FastAPI, com WebSocket para receber a voz durante a fala</li>
+<li><strong>Interface:</strong> HTML, CSS e JavaScript puros, sem etapa de build, pensada para computadores com 2 GB de RAM</li>
+<li><strong>Inteligência e vozes:</strong> Gemini API e ElevenLabs, com limites diários de uso e gravações reaproveitadas</li>
+<li><strong>Transcrição:</strong> whisper.cpp no PC e Web Speech API no navegador</li>
+<li><strong>Clima e mapa:</strong> Open-Meteo, RainViewer e OpenStreetMap</li>
+<li><strong>Acesso:</strong> rede privada com HTTPS pelo Tailscale; câmeras em WebRTC</li>
+<li><strong>Testes:</strong> 35 testes automáticos no servidor (pytest)</li>
+</ul>
+<hr>
+<h2>📜 Autoria</h2>
+<p>Software de titularidade e desenvolvimento exclusivo de <strong>TadeuReinaldo (tazzeus)</strong>. Todos os direitos reservados. Em uso pessoal e em desenvolvimento.</p>
+  </article>
+</main>
+</body>
+</html>
